@@ -1,0 +1,27 @@
+# Build output
+target/
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Challenge artifacts shipped with the assignment (kept locally, not committed)
+Robot work allocation system_EE.pdf
+Smart Package Everest Coding challenge.pdf
+instruction
